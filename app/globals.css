@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS Variables ── */
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-soft: #F7F9FC;
+  --text-main: #0B0F14;
+  --text-muted: #6B7280;
+  --brand-blue: #2563EB;
+}
+
+/* ── Base Styles ── */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+/* ── Selection ── */
+::selection {
+  background-color: var(--brand-blue);
+  color: #FFFFFF;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-soft);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ── Buttons (No Shadows, Fully Rounded) ── */
+.btn-primary {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  font-weight: 500;
+  padding: 0.875rem 2.5rem;
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #3B82F6;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #2563EB;
+  font-weight: 500;
+  padding: 0.875rem 2.5rem;
+  border-radius: 9999px;
+  border: 1px solid #2563EB;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background-color: #F7F9FC;
+}
+
+/* ── Section Sizing (Massive Whitespace) ── */
+.section-padding {
+  padding: 8rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 12rem 2rem;
+  }
+}
+
+/* ── Typography Guidelines ── */
+.heading-xl {
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #0B0F14;
+}
+
+.heading-lg {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: #0B0F14;
+}
+
+.heading-md {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0B0F14;
+}
+
+.body-lg {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.7;
+  color: #6B7280;
+}
+
+/* ── WhatsApp Sticky Button ── */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 50;
+  background: #25D366;
+  color: white;
+  padding: 1rem;
+  border-radius: 9999px;
+  transition: transform 0.2s ease;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2); /* very light shadow allowed for floating elements */
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.05);
+}
